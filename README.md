@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Aaryan 👋
 
-<!--
-**aaryan-builds/aaryan-builds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MS Electrical Engineering @ University of Southern California (USC)
+🔧 Embedded Systems | Wearables | Machine Learning  
+📍 Los Angeles, CA  
 
-Here are some ideas to get you started:
+## 🔬 Featured Projects
+- Multi-Sensor Wearable Health Device
+- Drone Telemetry System
+- Fraud Detection using ML
+- Computer Vision with YOLO
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+- Embedded C/C++, Sensor Intelligence 
+- STM32, ESP8266, ATmega328, Arduino, Rpi
+- PCB & FPC Design, Power Optimization,
+- Signal Processing and integrity
+- Python, Machine Learning, SDE
+
+## 🎯 What I Care About
+- Building things that *work in the real world*
+- Understanding systems end-to-end, not just one layer
+- Clean design, measurable results, and learning fast when things break
+
+## 📫 Let’s Connect
+- LinkedIn: https://www.linkedin.com/in/aaryansiddharthan/
+- Email: asiddhar@usc.edu
